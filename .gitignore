@@ -44,3 +44,6 @@ Thumbs.db
 app/google-services.json
 app/*.apk
 app/*.aab
+
+# Internal Reference (Local Only)
+WHOLE_APP.md

@@ -1,0 +1,6 @@
+# Add project specific ProGuard rules here.
+# By default, the flags in this file are appended to flags specified
+# in the build.gradle.kts file.
+
+# Keep Room entities
+-keep class com.pritam.pocketflow.data.** { *; }

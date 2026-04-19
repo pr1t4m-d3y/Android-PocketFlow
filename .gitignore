@@ -1,0 +1,46 @@
+# Project-specific Gradle/Android/IntelliJ/VS Code GitIgnore
+
+# Gradle files
+.gradle/
+build/
+*/build/
+gradlew
+gradlew.bat
+gradle/wrapper/gradle-wrapper.jar
+
+# Kotlin/JVM
+*.class
+*.log
+*.ctxt
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Android Studio
+.cxx/
+local.properties
+captures/
+.externalNativeBuild/
+.navigation/
+
+# VS Code
+.vscode/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# App specific
+app/google-services.json
+app/*.apk
+app/*.aab

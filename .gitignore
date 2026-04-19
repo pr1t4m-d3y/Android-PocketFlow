@@ -47,3 +47,4 @@ app/*.aab
 
 # Internal Reference (Local Only)
 WHOLE_APP.md
+local.properties

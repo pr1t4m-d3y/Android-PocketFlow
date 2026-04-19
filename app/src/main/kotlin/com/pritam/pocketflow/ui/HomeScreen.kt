@@ -6,7 +6,7 @@ import androidx.compose.animation.core.spring
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
-import androidx.compose.foundation.shape.CapsuleShape
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.*
@@ -65,7 +65,7 @@ fun HomeScreen(viewModel: HomeViewModel) {
                 Column(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .clip(CapsuleShape)
+                        .clip(CircleShape)
                         .background(BlueiOS.copy(alpha = 0.1f))
                         .padding(vertical = 25.dp),
                     horizontalAlignment = Alignment.CenterHorizontally
@@ -89,7 +89,7 @@ fun HomeScreen(viewModel: HomeViewModel) {
                 Box(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .clip(CapsuleShape)
+                        .clip(CircleShape)
                         .background(Color.LightGray.copy(alpha = 0.2f))
                         .clickable { viewModel.cancelLogging() }
                         .padding(vertical = 12.dp),
@@ -195,7 +195,7 @@ fun ExpandedLoggingForm(viewModel: HomeViewModel) {
             Box {
                 Surface(
                     onClick = { showMenu = true },
-                    shape = CapsuleShape,
+                    shape = CircleShape,
                     color = BlueiOS.copy(alpha = 0.1f),
                     contentColor = BlueiOS
                 ) {
